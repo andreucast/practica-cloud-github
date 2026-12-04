@@ -1,0 +1,7 @@
+name: Prova inicial
+on: [push]
+jobs:
+ comprovacio:
+ runs-on: ubuntu-latest
+ steps:
+ - run: echo "GitHub Actions funciona"
